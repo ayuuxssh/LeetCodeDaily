@@ -7,10 +7,10 @@ public:
             mp[it]++;
         }
         int count =0;
-        for(auto it:mp)
-        {
-            cout<<it.first<<" "<<it.second<<endl;
-        }
+        // for(auto it:mp)
+        // {
+        //     cout<<it.first<<" "<<it.second<<endl;
+        // }
         for(auto & it:arr)
         {
             if(mp[it]==1)
